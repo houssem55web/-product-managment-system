@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello,wolrd!</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  
+   <div class="crud">
+     <div class="head">
+      <h2>crud</h2>
+      <p>product managment system</p>
+     </div>
+
+
+
+
+     <div class="inputs">
+      <input placeholder="title" type="text" id="title">
+      <div class="price">
+        <input onkeyup="gettotal()" type="number" id="price" placeholder="price">
+        <input onkeyup="gettotal()" type="number" id="taxes" placeholder="taxes">
+        <input onkeyup="gettotal()" type="number" id="ads" placeholder="ads">
+        <input onkeyup="gettotal()" type="number" id="discount" placeholder="discount">
+        <small id="total"> </small>
+      </div>
+       <input placeholder="count" type="number" id="count">
+       <input placeholder="category" type="text" id="category">
+       <button id="submit" >Create</button>
+
+
+     </div>
+
+
+
+
+
+     <div class="outputs">
+      <div class="searchblock">
+        <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search">
+        <div class="btnsearch">
+          <button onclick="getsearchMood(this.id)" id="searchtitle">Search By Title</button>
+          <button onclick="getsearchMood(this.id)" id="searchcategory">Search By Category</button>
+
+        </div>
+      </div>
+      <div id="deleteall">
+        
+      </div>
+      <table>
+        <tr>
+          <th>Id</th>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Taxes</th>
+          <th>Ads</th>
+          <th>Discount</th>
+          <th>Total</th>
+          <th>Category</th>
+          <th>Update</th>
+          <th>Delete</th>
+        </tr>
+          <tbody id="tbody">   
+            
+           
+
+        </tbody>    
+      </table>
+
+
+     </div>
+
+
+
+
+   </div>
+ 
+  <script src="script.js"></script>
+ 
+</body>
+</html>
